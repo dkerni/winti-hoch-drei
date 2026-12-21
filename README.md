@@ -1,4 +1,4 @@
-# Winti hoch drei
+# Winti³
 
 Simple static onepager Website.
 
